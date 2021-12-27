@@ -1,8 +1,8 @@
-# LEDMatrix_2021 Manual
+# LEDMatrix_22 Manual
 
 ## Overview
 
-The LEDMatrix_21 library is a **medium weight**, two-dimensional graphics library for LED matricies/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of LED strip/panels - to build one big matrix. New and enhanced feature include:
+The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics library for LED matricies/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of LED strip/panels - to build one big matrix. New and enhanced feature include:
 
 - 2-wire LEDs: APA102, Adafruit's DotStar, SK9822, HD1701, LPD8806, SM16716, WS2801.
 - 1-wire Neomatrix LED strips and arrays (WS2812, etc.). 
