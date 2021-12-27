@@ -8,7 +8,7 @@ leds.m_LED[n] = CRGB::Red; //where n is the index into the LED strip.
 or
 leds.m_LED[leds.mXY(x,y)] = CRGB::Red;
 ```
-#### Memory mapping in LEDMatrix_21
+#### Memory mapping in LEDMatrix_22
 
 Below is a figure showing how the arrays are laid out. Leds[] is the CRGB (color) sized array that contains the entire LED matrix panel array. It is a 1-dimenion array, that is access through LEDMatrix functions in x,y coordinates. LEDMatrix’s leds[] array and FastLED’s m_led[] are equivalent. These are created in the cMatrixController() call in your sketch.
 
