@@ -1,0 +1,109 @@
+## List of Functions
+
+**All Arrays are Public**
+
+In LEDMatrix_21 the led array struct CRGB  leds[] should be used for addressing color memory. However, both the FastLED array m_LED[] and the LED Extender strip array are pubic for advanced programming.
+ ```c
+ struct CRGB *m_LED;         //LEDMatrix_21 moved to public from protected
+ struct CRGB* e_LED;           //Extender output array. Sized to longest LED strip
+
+ cLEDMatrixBase();
+virtual uint32_t mXY(uint16_t x, uint16_t y)=0;
+void SetLEDArray(struct CRGB *pLED);  // Only used with externally defined LED arrays
+struct CRGB *operator[](int n);
+struct CRGB &operator()(int16_t x, int16_t y);
+struct CRGB &operator()(int16_t i);
+int Size()  { return(m_WH); }
+int Width() { return(m_Width);  }
+int Height()  { return(m_Height); }
+void HorizontalMirror(bool FullHeight = true);
+void VerticalMirror();
+void QuadrantMirror();
+void QuadrantRotateMirror();
+void TriangleTopMirror(bool FullHeight = true);
+void TriangleBottomMirror(bool FullHeight = true);
+void QuadrantTopTriangleMirror();
+void QuadrantBottomTriangleMirror();
+void drawPixel(int16_t x, int16_t y, CRGB Col);
+void drawLine(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
+void drawRectangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
+void drawCircle(int16_t xc, int16_t yc, uint16_t r, CRGB Col);
+void drawFilledRectangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
+void drawFilledCircle(int16_t xc, int16_t yc, uint16_t r, CRGB Col);
+```
+================LEDMatrix_21 additions ============================
+```c
+CRGB getPixel(int16_t x, int16_t y);
+void fadeAll(uint16_t value);
+void fillScreen(CRGB color);
+void drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, CRGB color);
+void drawFastVLine(int16_t x, int16_t y, int16_t h, CRGB color);
+void drawFastHLine(int16_t x, int16_t y, int16_t w, CRGB color);
+void drawFilledTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, CRGB color);
+void drawCircleHelper(int16_t x0, int16_t y0, int16_t r, uint8_t cornername, CRGB color);
+void drawFillCircleHelper(int16_t x0, int16_t y0, int16_t r, uint8_t cornername, int16_t delta, CRGB color);
+void drawRoundRect(int16_t x, int16_t y, int16_t w, int16_t h, int16_t r, CRGB color);
+void drawFillRoundRect(int16_t x, int16_t y, int16_t w, int16_t h, int16_t r, CRGB color);
+void clear();
+void showColor(CRGB color);
+void setBrightness(uint8_t bght);
+```
+-----------------------text-----------------------------------------
+```c
+void setCursor(int16_t x, int16_t y);
+void setTextColor(CRGB c);
+void setTextColor(CRGB c, CRGB bg);
+void setTextSize(uint8_t s);
+void setTextWrap(boolean w);
+void setRotation(uint8_t r);
+void cp437(boolean x=true);
+void setFont(const GFXfont *f = NULL);
+int16_t getCursorX(void) const;      // get current cursor position (get rotation safe maximum values)
+int16_t getCursorY(void) const;
+uint8_t getRotation(void) const;
+void getTextBounds(char *string, int16_t x, int16_t y, int16_t *x1, int16_t *y1, uint16_t *w, uint16_t *h);
+void getTextBounds(const __FlashStringHelper *s, int16_t x, int16_t y, int16_t *x1, int16_t *y1, uint16_t *w, uint16_t *h);
+void drawChar(int16_t x, int16_t y, unsigned char c, CRGB color, CRGB bg, uint8_t size);
+void write(char);
+void print(char text[]);
+void invertDisplay();
+void invertSquare(int16_t x0, int16_t y0, int16_t x1, int16_t y1);
+```
+-----------------------------bitmaps ----------------------------------
+```c
+void drawBitmap(int16_t x, int16_t y, const uint8_t * bitmapName, int16_t w, int16_t h, CRGB color);
+void drawBitmap(int16_t x, int16_t y, const uint8_t * bitmapName, int16_t w, int16_t h, CRGB color, CRGB bg);
+void drawBitmap(int16_t x, int16_t y, uint8_t* bitmapName, int16_t w, int16_t h, CRGB color);
+void drawBitmap(int16_t x, int16_t y, uint8_t* bitmapName, int16_t w, int16_t h, CRGB color, CRGB bg);
+void drawXBitmap(int16_t x, int16_t y, const uint8_t* bitmapName, int16_t w, int16_t h, CRGB color);
+```
+=======LEDMatrix_21 additions - 24 bit full color bitmaps ==============
+```c
+void _bitmapZigzag(int16_t x, int16_t y, uint8_t i,  uint8_t j, int16_t w, boolean zigzag, CRGB col); 
+void drawBitmap24(int16_t x, int16_t y, const long* bitmapName, int16_t w, int16_t h, boolean progMem, boolean zigzag, CRGB bg); 
+void drawBitmap24(int16_t x, int16_t y, const long* bitmapName, int16_t w, int16_t h, CRGB bg);
+```
+ ========LEDMatrix_21 additions - 24 bit full color sprites =============   
+ ```c
+void spriteInit(uint8_t spriteNum, int16_t w, int16_t h, const long* bitmapName, boolean progMem, boolean zigzag);
+void drawSprite(uint8_t spriteNum, int16_t x, int16_t y, CRGB bg);
+void eraseSprite(uint8_t spriteNum, int16_t x1, int16_t y1, CRGB bg);
+```
+======LEDMatrix_21 additions - 24 bit full color screen block save-restore ====== 
+```c
+boolean blockInit(uint8_t blockNum, uint8_t w, uint8_t h);
+boolean blockStore(uint8_t blockNum, int16_t x1, int16_t y1);
+void blockRestore(uint8_t blockNum, int16_t x1, int16_t y1);
+void blockRestore(uint8_t blockNum);
+void freeBlock(uint8_t blockNum);
+```
+==============LEDMatrix_21  EXTENDER hardware ======================
+```c
+void LEDShow();
+void LEDShow(uint8_t gBrightness);
+void LEDShow(uint8_t Bank, uint8_t gBrightness);
+void LEDShow(uint8_t Bank1, uint8_t Bank2, uint8_t gBrightness);
+void LEDShow(uint8_t Bank1, uint8_t Bank2, uint8_t Bank3, uint8_t gBrightness);
+void ExtInit(uint16_t numLeds, uint8_t numBanks, uint8_t numStrips, uint8_t brightness);
+void defineBanks();
+```
