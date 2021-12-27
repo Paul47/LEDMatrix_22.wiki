@@ -45,7 +45,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 #define HAS_BLOCKS  false  
 #define HAS_EXTENDER  false
 ```
-| 	                       | 	Configuration_21.h settings	                                           |
+| 	                       | 	Configuration_22.h settings	                                           |
 | ---                      | ---                                                                       |
 |                          |Simple led array with one continuous led strip.                            |
 |                          |No tiling or Extender Bank routines available.	                           |
@@ -60,7 +60,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 #define HAS_BLOCKS  true 
 #define HAS_EXTENDER false
 ```
-|                            |Configuration_21.h settings                                        |
+|                            |Configuration_22.h settings                                        |
 | ---                        | ---                                                               |
 |                            |Complex arrays with Blocks/tiling sub-configurations.              |
 |                            |Array is made up of one continuous led strip.                      |
@@ -75,7 +75,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 #define HAS_EXTENDER  true
 ```
 
-| 	                          |Configuration_21.h settings                                                                         |
+| 	                          |Configuration_22.h settings                                                                         |
 | ---                         | ---                                                                                                |
 |                             |Simple led array without tiles and zigzaging.                                                       |
 |                             |Led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips|
@@ -89,7 +89,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 #define HAS_BLOCKS  true
 #define HAS_EXTENDER  true
 ```
-| 		                      |Configuration_21.h setting                                                                           |
+| 		                      |Configuration_22.h setting                                                                           |
 | ---                         | ---                                                                                                 |
 |                             |Complex arrays with Blocks/tiling sub-configurations.                                                |
 |                             |Led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
