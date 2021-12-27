@@ -29,7 +29,7 @@ Finally, each BANK is using the same 4 pins and the SAME 256 LED array. memcpy c
 
 #### Section 3a: #define HAS_EXTENDER
 
-If you are not using the LED Extender Shields, ignore this section and the header definitions. Set HAS_EXTENDER false, or use an example configuration_21.h without this section.
+If you are not using the LED Extender Shields, ignore this section and the header definitions. Set HAS_EXTENDER false, or use an example configuration_22.h without this section.
 
 
 #### Section 3b: LED Extender pin definitions in the Extender section
