@@ -77,19 +77,19 @@ void drawBitmap(int16_t x, int16_t y, uint8_t* bitmapName, int16_t w, int16_t h,
 void drawBitmap(int16_t x, int16_t y, uint8_t* bitmapName, int16_t w, int16_t h, CRGB color, CRGB bg);
 void drawXBitmap(int16_t x, int16_t y, const uint8_t* bitmapName, int16_t w, int16_t h, CRGB color);
 ```
-=======LEDMatrix_21 additions - 24 bit full color bitmaps ==============
+=======LEDMatrix_22 additions - 24 bit full color bitmaps ==============
 ```c
 void _bitmapZigzag(int16_t x, int16_t y, uint8_t i,  uint8_t j, int16_t w, boolean zigzag, CRGB col); 
 void drawBitmap24(int16_t x, int16_t y, const long* bitmapName, int16_t w, int16_t h, boolean progMem, boolean zigzag, CRGB bg); 
 void drawBitmap24(int16_t x, int16_t y, const long* bitmapName, int16_t w, int16_t h, CRGB bg);
 ```
- ========LEDMatrix_21 additions - 24 bit full color sprites =============   
+ ========LEDMatrix_22 additions - 24 bit full color sprites =============   
  ```c
 void spriteInit(uint8_t spriteNum, int16_t w, int16_t h, const long* bitmapName, boolean progMem, boolean zigzag);
 void drawSprite(uint8_t spriteNum, int16_t x, int16_t y, CRGB bg);
 void eraseSprite(uint8_t spriteNum, int16_t x1, int16_t y1, CRGB bg);
 ```
-======LEDMatrix_21 additions - 24 bit full color screen block save-restore ====== 
+======LEDMatrix_22 additions - 24 bit full color screen block save-restore ====== 
 ```c
 boolean blockInit(uint8_t blockNum, uint8_t w, uint8_t h);
 boolean blockStore(uint8_t blockNum, int16_t x1, int16_t y1);
@@ -97,7 +97,7 @@ void blockRestore(uint8_t blockNum, int16_t x1, int16_t y1);
 void blockRestore(uint8_t blockNum);
 void freeBlock(uint8_t blockNum);
 ```
-==============LEDMatrix_21  EXTENDER hardware ======================
+==============LEDMatrix_22  EXTENDER hardware ======================
 ```c
 void LEDShow();
 void LEDShow(uint8_t gBrightness);
