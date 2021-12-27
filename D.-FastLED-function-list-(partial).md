@@ -1,6 +1,6 @@
 ### FastLED function list (partial)
 
-These Fast_LED are relevant to the LEDMatrix_21 library and can add additional led control to your sketches. 
+These Fast_LED are relevant to the LEDMatrix_22 library and can add additional led control to your sketches. 
 
 
 | 	FastLED.h 	 | 		 |
