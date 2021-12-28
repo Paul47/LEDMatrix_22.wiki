@@ -17,9 +17,9 @@ For multiplexing/banking, a new array, e_led[] is created in the EXTInit() funct
 
 **NOTE: The ExtInit() call REPLACES the FastLED.addLeds call. 
 All initialization is performed by ExtInit()**
-
+```c
 leds.ExtInit(NUM_LEDS, NUM_BANKS, NUM_STRIPS, BRIGHTNESS);      // init params for Extender functions
-
+```
 Here is how the Extender Banking is segmented from the full LED matrix array:
 
 
