@@ -57,7 +57,7 @@ For 24 bit bitmapping and sprites see the sketches specific to those library fun
     Cylon
     flowingRainbow
 
-### LEDMatrix_22.ino
+#### LEDMatrix_22.ino
 Menu driven mapping tests for LEDMatrix_22 library
 
 This sketch allows you to test the mapping of your matrix panel. These menu functions are available through the serial terminal. The general report is printed first so you can review your settings.
