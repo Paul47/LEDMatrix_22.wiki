@@ -1,7 +1,7 @@
 # LEDMatrix_22 Manual
 ## Overview
 
-The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics library for LED matricies/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of LED strip/panels - to build one big matrix. New and enhanced feature include:
+The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics library for LED matrices/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of LED strip/panels - to build one big matrix. New and enhanced feature include:
 
 - 2-wire LEDs: APA102, Adafruit's DotStar, SK9822, HD1701, LPD8806, SM16716, WS2801.
 - 1-wire Neomatrix LED strips and arrays (WS2812, etc.). 
@@ -12,7 +12,7 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - Option to read a XYTable_LookUp.h to replace slower, complex coordinate calculations. 
 - An Arduino sketch utility to create the lookup table is included.
   - The lookup table option allows for irregularly shaped LED physical layouts. 
-- A report generator to comfirm proper LED array mapping configuration.
+- A report generator to confirm proper LED array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
 
 <img src="https://github.com/Paul47/LEDMatrix_21/blob/main/wiki_images/image_1.png" width="500">
