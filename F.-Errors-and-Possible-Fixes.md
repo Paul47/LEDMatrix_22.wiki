@@ -31,3 +31,4 @@ This occurs as more fonts or bitmaps are included into LEDMatrix_21. For example
  
 This .cpp may cause compile errors in Visual Studio or VS Code when a new sln or proj is created. Simply REMOVE the .cpp from the editor's file explorer list (without deleting). It's in Source Files.
  
+
