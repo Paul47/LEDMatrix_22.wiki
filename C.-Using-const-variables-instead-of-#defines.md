@@ -7,13 +7,22 @@ Previous LEDMatrix versions and FastLED used (required) #defined constants like 
 
 Using constant variables (see the table below) instead of #defines eliminates complier errors if defines are not instantiated (for example when MATRIX_TILE_HEIGHT is not defined because HAS_BLOCKS is false).  LEDMatrix_22 declares a set of constant variable with similar names. These default to zero if their corresponding HAS_BLOCKS and/or HAS_EXTENDER are not defined or set to false.
 
-For example: If HAS_BLOCKS is not defined or HAS_BLOCKS = false, MATRIX_TILE_HEIGHT is not defined and will cause a compiler error in present ANYWHERE in your sketch. In this case use c.tileHeight in your code instead of MATRIX_TILE_HEIGHT. ”c.” is the class name you used to configure the library. In the examples this is leds. So the variable is leds.tileHeight. The variable leds.tileHeight = 0 by default if Blocks are not enabled. No complier errors will occur and loops over leds.tileHeight rather than MATRIX_TILE_HEIGHT are skipped. 
+For example: If HAS_BLOCKS is not defined or HAS_BLOCKS = false, MATRIX_TILE_HEIGHT is not defined and will cause a compiler error in present ANYWHERE in your sketch. In this case use leds.tileHeight in your code instead of MATRIX_TILE_HEIGHT. ”c.” is the class name you used to configure the library. In the examples this is leds. So the variable is leds.tileHeight. The variable leds.tileHeight = 0 by default if Blocks are not enabled. No complier errors will occur and loops over leds.tileHeight rather than MATRIX_TILE_HEIGHT are skipped. 
 
 You can test for these cases and handle the condition as needed.
 
-##### List of all definitions describing the matrix panel
+##### FastLED #defined constants – more flexible programming
 
-**USING VARIABLES INSTEAD OF DEFINITIONS DURING CODING REMOVES undefined ERRORS and confusing #if....#endif brackets.**
+FastLED requires most matrix parameters to be #defined rather than declared. This is primarily for speed.
+This can make programming more complicated when you want to use these parameters in you code.
+LEDMatrix_22 creates GLOBAL CONSTANT VARIABLES for each of these matrix defines. With the popularity of 32 bit 
+MCUs like Teensy, using constant variables are not as critical to speed loss as 8 bit MCUs like Arduino UNO. 
+While you cannot change the values of these constants, I recommend your use these rather than the defined tokens unless speed is an issue. Here are the constant variable alias for each defined one. 
+
+
+List of all definitions describing the matrix panel
+
+**USING VARIABLES INSTEAD OF DEFINITIONS DURING CODING REMOVES undefined ERRORS and confusing #if....#endif brackets**
 
 "c." is the user defined class such as "leds."
 
@@ -25,8 +34,8 @@ You can test for these cases and handle the condition as needed.
 | c.matrixType        | MATRIX_TYPE   | HORIZONTAL_MATRIX, VERTICAL_MATRIX, 
 |                     |               | HORIZONTAL_ZIGZAG_MATRIX, VERTICAL_ZIGZAG_M 
 |                     |               | **what direction does the FIRST row of LEDs flow? 
-| c.ledHrorizDir      | HORIZ_DIR     | LEFT_2_RIGHT, RIGHT_2_LEFT 
-| c.ledVertDir        | VERT_DIR      | BOTTOM.UP, TOP_DOWN 
+| c.ledHrorizDir      | LEDS_HORIZ_DIR     | LEFT_2_RIGHT, RIGHT_2_LEFT 
+| c.ledVertDir        | LEDS_VERT_DIR      | BOTTOM.UP, TOP_DOWN 
 |                     |               
 | **TilesBlocks**     |               
 | c.tileWidth         | MATRIX_TILE_WIDTH   | width of EACH MATRIX "cell" (not total across the entire panel 
