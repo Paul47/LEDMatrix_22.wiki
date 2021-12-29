@@ -2,7 +2,7 @@
 
 **This Extender is for 2-wire LEDS only. Leds with data and clock lines like the APA102**
 
-<img src="https://github.com/Paul47/LEDMatrix_21/blob/main/wiki_images/image_7.png" width = "400" align = "RIGHT">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png" width = "400" align = "RIGHT">
 
 This Teensy shield comes in several configurations: 1) stackable and “rotatable” shield for Teensy 3.5 to 4.1 (4.0 or 4.1 recommended), and 2) stand-alone PCB for other processor boards. 
 Each design above also has a: 3) 1-wire LED and 4) 2-wire LED pin configuration. 32 bit MCUs are recommended for non-shield versions. 8 bit MCUs don’t have the speed or memory for large LED matrix applications.
