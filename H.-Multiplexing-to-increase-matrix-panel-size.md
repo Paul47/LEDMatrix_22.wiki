@@ -37,7 +37,7 @@ Number of MCU pins versus strips supported using the Extender
 See the Section Dr Oldies LED Extender for more details.
 |  | 
 | --- |
-<img src="https://github.com/Paul47/LEDMatrix_21/blob/main/wiki_images/image_5.png" width = "800" align = "CENTER">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_5.png" width = "800" align = "CENTER">
 
 
 
