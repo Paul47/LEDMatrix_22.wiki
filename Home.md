@@ -15,7 +15,7 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - A report generator to confirm proper LED array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
 
-<img src="https://github.com/Paul47/LEDMatrix_21/blob/main/wiki_images/image_1.png" width="500">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_1.png" width="500">
 
 - Along with a soon-to-be-release *Dr Oldies LED Extender shields*, 1-wire and 2-wire LED strips can be wired in multiple Banks to reduce LED strip length. The extender: 
   - Eliminates LED "sparkle" and flashing (a frustrating problem with 2-wire LED types) by reducing the number of LEDS needed in series.
