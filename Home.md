@@ -18,7 +18,8 @@ The LEDSMatrix_22 library is a **medium weight**, two-dimensional graphics libra
 - Method names now use Adafruit_GFX naming (for similar methods).
 
 <img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_0.png" width = "400" align = "RIGHT">
-
+Figure 0. Panel of 1024 leds of 16 8x8 tiles
+ 
 *Dr Oldies LEDS Extender shields*,
 - Along with a soon-to-be-release *Dr Oldies LEDS Extender shields*, 1-wire and 2-wire LEDS strips can be wired in multiple Banks to reduce LEDS strip length. The extender: 
   - Eliminates LEDS "sparkle" and flashing (a frustrating problem with 2-wire LEDS types) by reducing the number of LEDS needed in series.
