@@ -16,9 +16,8 @@ The LEDSMatrix_22 library is a **medium weight**, two-dimensional graphics libra
   - The lookup table option allows for irregularly shaped LEDS physical layouts. 
 - A report generator to confirm proper LEDS array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
-<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png" width = "400" align = "RIGHT">
 
-<img src="https://github.com/Paul47/LEDSMatrix_21/blob/main/wiki_images/image_0.png">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_0.png" width = "400" align = "RIGHT">
 
 *Dr Oldies LEDS Extender shields*,
 - Along with a soon-to-be-release *Dr Oldies LEDS Extender shields*, 1-wire and 2-wire LEDS strips can be wired in multiple Banks to reduce LEDS strip length. The extender: 
