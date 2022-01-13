@@ -16,6 +16,7 @@ The LEDSMatrix_22 library is a **medium weight**, two-dimensional graphics libra
   - The lookup table option allows for irregularly shaped LEDS physical layouts. 
 - A report generator to confirm proper LEDS array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png" width = "400" align = "RIGHT">
 
 <img src="https://github.com/Paul47/LEDSMatrix_21/blob/main/wiki_images/image_0.png">
 
