@@ -1,6 +1,7 @@
 ## Dr Oldies LEDS Extender
 
-<img src="/wiki_images/image_7.png" width = "400" align = "RIGHT">
+
+
 [[https://github.com/Paul47/LEDMatrix_22/blob/master/wiki_images/image_0.png|alt=octocat]]
 
 This Teensy shield comes in several configurations: 1) stackable and “rotatable” shield for Teensy 3.5 to 4.1 (4.0 or 4.1 recommended), and 2) stand-alone PCB for other processor boards. 
