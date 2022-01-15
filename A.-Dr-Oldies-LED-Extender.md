@@ -2,7 +2,7 @@
 
 
 
-[[https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png|alt=LED Extender]]
+[[https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png|alt=LED Extender|align = "RIGHT"]]
 
 <img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png" width = "300" align = "RIGHT">
 
