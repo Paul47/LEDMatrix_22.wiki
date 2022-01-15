@@ -1,32 +1,35 @@
 ## Examples
 
-In the examples folder there are 3 types of examples
-•	example XYTable_LookUp files
-•	XYTable_LookUp16x16
-•	XYTable_LookUp32x32
-•	example_configuration files
-•	1x144 leds strip
-•	8x8_LEDS_zigzag_Panel
-•	16x16_2x2 tiles_zigzag_NO_extender
-•	32x32_4x4_tiles_zigzag_4x4_extender
-•	32x32_4x4_tiles_zigzag_NO_extender
-•	examples (Sketches)
-•	bitmaps_and_sprite_tests
-•	bitmap_test
-•	bitmap24_test
-•	block_copy
-•	sprites_test
-•	Cylon_22
-•	Cylon_strip
-•	Extender test examples
-•	flowingRainbow_22
-•	fontTest
-•	introduction
-•	LEDSMatrix_22
-•	stepThruBasicFunctions
-•	Table_Mark_Estes_LEDSMatrix_22
-•	test_configuration_1st
-•	testBrightness2Failure
+In the examples folder there are 3 types of examples:
+
+* example XYTable_LookUp files
+> * XYTable_LookUp16x16
+> * XYTable_LookUp32x32
+* example_configuration files
+* > 1x144 leds strip
+> * 8x8_LEDS_zigzag_Panel
+> * 16x16_2x2 tiles_zigzag_NO_extender
+> * 32x32_4x4_tiles_zigzag_4x4_extender
+> * 32x32_4x4_tiles_zigzag_NO_extender
+* examples (Sketches)
+* > bitmaps_and_sprite_tests
+> * bitmap_test
+> * bitmap24_test
+> * block_copy
+> * sprites_test
+> * Cylon_22
+> * Cylon_strip
+* E> xtender test examples
+> * flowingRainbow_22
+> * fontTest
+> * introduction
+> * LEDSMatrix_22
+> * stepThruBasicFunctions
+> * Table_Mark_Estes_LEDSMatrix_22
+> * test_configuration_1st
+> * testBrightness2Failure
+
+
 #### fontTest.ino
 //fontTest.ino will run on any size panel
 
