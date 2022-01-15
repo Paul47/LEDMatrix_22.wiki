@@ -22,7 +22,7 @@ leds. addleds();      // init params for Extender functions
 ```
 Here is how the Extender Banking is segmented from the full LEDS matrix array:
 
-<img src="https://github.com/Paul47/LEDSMatrix_21/blob/main/wiki_images/image_6.png" width = "700">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_6.png" width = "700">
 
 <Figure 9 Array memory Schema (mapping)>
 
