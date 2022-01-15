@@ -28,8 +28,8 @@ void drawPixel(int16_t x, int16_t y, CRGB Col);
 void drawLine(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
 void drawRectangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
 void drawCircle(int16_t xc, int16_t yc, uint16_t r, CRGB Col);
-void drawFiledsRectangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
-void drawFiledsCircle(int16_t xc, int16_t yc, uint16_t r, CRGB Col);
+void drawFilledRectangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, CRGB Col);
+void drawFilledCircle(int16_t xc, int16_t yc, uint16_t r, CRGB Col);
 ```
 ================LEDSMatrix_22 additions ============================
 ```c
@@ -39,7 +39,7 @@ void fillScreen(CRGB color);
 void drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, CRGB color);
 void drawFastVLine(int16_t x, int16_t y, int16_t h, CRGB color);
 void drawFastHLine(int16_t x, int16_t y, int16_t w, CRGB color);
-void drawFiledsTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, CRGB color);
+void drawFilledTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_t x2, int16_t y2, CRGB color);
 void drawCircleHelper(int16_t x0, int16_t y0, int16_t r, uint8_t cornername, CRGB color);
 void drawFillCircleHelper(int16_t x0, int16_t y0, int16_t r, uint8_t cornername, int16_t delta, CRGB color);
 void drawRoundRect(int16_t x, int16_t y, int16_t w, int16_t h, int16_t r, CRGB color);
