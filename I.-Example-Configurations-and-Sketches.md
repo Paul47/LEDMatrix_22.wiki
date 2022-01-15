@@ -6,7 +6,7 @@ In the examples folder there are 3 types of examples:
 > * XYTable_LookUp16x16
 > * XYTable_LookUp32x32
 * example_configuration files
-* > 1x144 leds strip
+> * 1x144 leds strip
 > * 8x8_LEDS_zigzag_Panel
 > * 16x16_2x2 tiles_zigzag_NO_extender
 > * 32x32_4x4_tiles_zigzag_4x4_extender
