@@ -12,14 +12,14 @@ In the examples folder there are 3 types of examples:
 > * 32x32_4x4_tiles_zigzag_4x4_extender
 > * 32x32_4x4_tiles_zigzag_NO_extender
 * examples (Sketches)
-* > bitmaps_and_sprite_tests
+> * bitmaps_and_sprite_tests
 > * bitmap_test
 > * bitmap24_test
 > * block_copy
 > * sprites_test
 > * Cylon_22
 > * Cylon_strip
-* E> xtender test examples
+* Extender test examples
 > * flowingRainbow_22
 > * fontTest
 > * introduction
