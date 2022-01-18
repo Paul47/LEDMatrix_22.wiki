@@ -1,3 +1,5 @@
+I. Example Configurations and Sketches
+
 ## Examples
 
 In the examples folder there are 3 types of examples:
@@ -6,7 +8,7 @@ In the examples folder there are 3 types of examples:
 > * XYTable_LookUp16x16
 > * XYTable_LookUp32x32
 * example_configuration files
-> * 1x144 leds strip
+> * 1x144 led strips
 > * 8x8_LEDS_zigzag_Panel
 > * 16x16_2x2 tiles_zigzag_NO_extender
 > * 32x32_4x4_tiles_zigzag_4x4_extender
@@ -23,9 +25,9 @@ In the examples folder there are 3 types of examples:
 > * flowingRainbow_22
 > * fontTest
 > * introduction
-> * LEDSMatrix_22
+> * LEDMatrix_22
 > * stepThruBasicFunctions
-> * Table_Mark_Estes_LEDSMatrix_22
+> * Table_Mark_Estes_LEDMatrix_22
 > * test_configuration_1st
 > * testBrightness2Failure
 
@@ -33,7 +35,7 @@ In the examples folder there are 3 types of examples:
 #### fontTest.ino
 //fontTest.ino will run on any size panel
 
-You can use Adafruit_GFX default and custom fonts with LEDSMatrix_22. You can dowbload these fonts with the Adafruit library or ither web sites.
+You can use Adafruit_GFX default and custom fonts with LEDMatrix_22. You can dowbload these fonts with the Adafruit library or ither web sites.
 
 Using custom fonts can be confusing. This example shows how to include and use these fonts. One point to note is that AF default fonts x,y is in the upper left of the character. Custom foints x,y is in the lower left. Wrapping does not appear to work with all custom fonts.
 
@@ -45,7 +47,7 @@ Using custom fonts can be confusing. This example shows how to include and use t
     //printTest();
 
 #### Introduction.ino
-RUN LEDSMatrix_22.ino 1ST TO TEST YOUR LEDS MATRIX PANEL HARDWARE AND SOFTWARE CONFIGURATION
+RUN LEDMatrix_22.ino 1ST TO TEST YOUR led matriX PANEL HARDWARE AND SOFTWARE CONFIGURATION
 
 This sketch introduces you to the numerous functions of this library. Here are the demo functions. These should work regardless of the size of your panel, but some may look odd if the panel is smaller than 16x16.
 For 24 bit bitmapping and sprites see the sketches specific to those library functions. Don't try these until you have the basics down.
@@ -60,12 +62,12 @@ For 24 bit bitmapping and sprites see the sketches specific to those library fun
     Cylon
     flowingRainbow
 
-### LEDSMatrix_22.ino
-Menu driven mapping tests for LEDSMatrix_22 library
+### LEDMatrix_22.ino
+Menu driven mapping tests for LEDMatrix_22 library
 
 This sketch allows you to test the mapping of your matrix panel. These menu functions are available through the serial terminal. The general report is printed first so you can review your settings.
 
-If your setting do not include tiling or the extender hardware, these choices will be disableds.
+If your setting do not include tiling or the extender hardware, these choices will be disabled.
 
 MOST PROBLEMS ARE CAUSED BY IMPROPER SETTINGS OF THE MATRIX PANEL, TILES/BLOCKS. OR EXTENDER SETTINGS
 
@@ -96,12 +98,12 @@ Count the number of brightness levels until your matrix panel leds breakup.
 Adjust the speed (Mhz) and frames per second (fps) for the best balance.
 
 #### Table_Mark_Estes_22
-Mark Estes' Table code modified (yet again) to work with the LEDSMatrix_22 library.
+Mark Estes' Table code modified (yet again) to work with the LEDMatrix_22 library.
 Steps through 113 patterns, and modifies the patterns on following passes.
-With this library should be scalable to any size LEDS matrix panel.
+With this library should be scalable to any size led matrix panel.
 However, not all patterns will be centered in both x and y for non-square panels.
 
-#### Mods for LEDSMatrix_22
+#### Mods for LEDMatrix_22
 Edited the short list to run through more interesting patterns.
 Just a few global changes needed for example change class to leds.
 Fixed bugs in #8 and #9 that caused lockup
@@ -127,3 +129,4 @@ Lets you see some of my favorite patterns given that the whole list is otherwise
 
 Below is a demo of that code running on top of SmartMatrix::GFX:
 ![image](https://user-images.githubusercontent.com/1369412/54888844-266bc480-4e5e-11e9-904e-75f417a7d9d2.png 
+
