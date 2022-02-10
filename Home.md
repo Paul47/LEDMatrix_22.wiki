@@ -21,7 +21,7 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - A report generator to confirm proper led array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
 
-<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_0.png" width = "800" align = "RIGHT">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_0.png" width = "400" align = "RIGHT">
 Figure 0. Panel of 1024 leds of 16 8x8 tiles
  
 *Dr Oldies LED Extender shields*,
