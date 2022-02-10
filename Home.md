@@ -7,7 +7,7 @@
 
 *If you just want to jump directly into LEDMatrix_22 set up for your LED project, go to Section “5. Set up using configuration_22.h”*
 
-The LEDMatrix_22 library is a ** medium weight **, two-dimensional graphics library for led matrices/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of led strips/panels - to build one big matrix. New and enhanced feature include:
+The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics library for led matrices/arrays using FastLED. This is an update and enhancement of previous LEDMatrix libraries. In addition to drawing shapes, and text, this library expands image and animation handling to 24 bit color. Larger displays can be formed using tiles of led strips/panels - to build one big matrix. New and enhanced feature include:
 
 - 2-wire leds: APA102, Adafruit's DotStar, SK9822, HD1701, LPD8806, SM16716, WS2801.
 - 1-wire Neomatrix led stripss and arrays (WS2812, etc.). 
@@ -22,7 +22,7 @@ The LEDMatrix_22 library is a ** medium weight **, two-dimensional graphics libr
 - Method names now use Adafruit_GFX naming (for similar methods).
 
 <img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_0.png" width = "400" align = "RIGHT">
-Figure 0. Panel of ** 3072 leds ** in 48 8x8 tiles, configured as 12 led strips in 3 Banks of 4 strips in each Bank. 
+Figure 0. Panel of **3072 leds** in 48 8x8 tiles, configured as 12 led strips in 3 Banks of 4 strips in each Bank. 
  
 *Dr Oldies LED Extender shields*,
 - Along with a soon-to-be-release *Dr Oldies LED Extender shields*, 1-wire and 2-wire led stripss can be wired in multiple Banks to reduce led strips length. The extender: 
