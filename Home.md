@@ -1,7 +1,7 @@
 # LEDMatrix_22 Manual
 
 
-(https://user-images.githubusercontent.com/5505330/155419275-f495fd65-7576-45b4-9a61-fb1d8fcb5266.mp4)
+https://user-images.githubusercontent.com/5505330/155419275-f495fd65-7576-45b4-9a61-fb1d8fcb5266.mp4
 
 **VIDEO: Panel of 3072 leds in 48 8x8 tiles, configured as 12 led strips in 3 Banks of 4 strips in each Bank.** 
 
