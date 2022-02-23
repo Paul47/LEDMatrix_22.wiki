@@ -1,6 +1,6 @@
 # LEDMatrix_22 Manual
 
-<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/Star_burst.png">
+<img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/Star_burst.png"  width = "700" >
 
 https://user-images.githubusercontent.com/5505330/155419275-f495fd65-7576-45b4-9a61-fb1d8fcb5266.mp4
 
