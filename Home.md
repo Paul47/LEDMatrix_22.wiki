@@ -21,9 +21,9 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - A report generator to confirm proper led array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
 
-https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/balls.mp4
+https://user-images.githubusercontent.com/5505330/155419275-f495fd65-7576-45b4-9a61-fb1d8fcb5266.mp4
 
-**Figure 0. Panel of 3072 leds in 48 8x8 tiles, configured as 12 led strips in 3 Banks of 4 strips in each Bank.** 
+**Figure: Panel of 3072 leds in 48 8x8 tiles, configured as 12 led strips in 3 Banks of 4 strips in each Bank.** 
  
 *Dr Oldies LED Extender shields*,
 - Along with a soon-to-be-release *Dr Oldies LED Extender shields*, 1-wire and 2-wire led stripss can be wired in multiple Banks to reduce led strips length. The extender: 
