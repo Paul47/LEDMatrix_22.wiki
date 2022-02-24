@@ -21,15 +21,15 @@ With FastLED you can break long strips into a number of shorter strips by creati
 
 ### LEDMatrix_22 multiple "controllers"
 
-LEDMatrix_22 combines one of these FastLED multiple controller schema with a hardware "Extender" board to expand the number of led stripss with a minimum of MCU pins. This section explains the implementation. In the figure below, look at Bank 0. Using 1 to 4 FastLED controllers, we can send data and clock signals to to up to 4 corresponding led stripss. This uses 2 data and 2 clock pins rather than 4 pairs (saving 4 pins). Without getting into the details yet, LEDMatrix_22 multiplexes the data and clock lines to that only one pair if data/clock pins synchronize with 1 led strips at a time.
+LEDMatrix_22 combines one of these FastLED multiple controller schema with a hardware "Extender" board to expand the number of led strips with a minimum of MCU pins. This section explains the implementation. In the figure below, look at Bank 0. Using 1 to 4 FastLED controllers, we can send data and clock signals to to up to 4 corresponding led strips. This uses 2 data and 2 clock pins rather than 4 pairs (saving 4 pins). Without getting into the details yet, LEDMatrix_22 multiplexes the data and clock lines to that only one pair if data/clock pins synchronize with 1 led strips at a time.
 
 This is a reduction of 8 pins to 4 pins.
 
-Adding a 2-input AND gate chip, to the extender board allows multiple boards to be "stacked," into multiple Banks. This is done by utilizing the chip's enable pin to enable on Bank at a time.  So with 2 data, 2 clock, and any number of enable pins, led stripss can be broken down into shorter lengths - reducing or eliminating led breakdown.
+Adding a 2-input AND gate chip, to the extender board allows multiple boards to be "stacked," into multiple Banks. This is done by utilizing the chip's enable pin to enable on Bank at a time.  So with 2 data, 2 clock, and any number of enable pins, led strips can be broken down into shorter lengths - reducing or eliminating led breakdown.
 
 Number of MCU pins versus strips supported using the Extender
 
-| # data pins|# clock pins|# enable pins|led stripss|pins saved |
+| # data pins|# clock pins|# enable pins|led strips|pins saved |
 | --- | --- | --- | --- | --- |
 | 2 | 2| 0 | 4 strips | 4 |
 | 2 | 2| 2 | 8 strips | 10 |
