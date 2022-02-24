@@ -5,7 +5,7 @@ F. Errors and Possible Fixes
 ##### Sparkles and pattern breakup (Dotstar and APA102)
 Data transmission for 2-wire leds fail if strips are “too long.” Depending on your setup, this may be after 255, 144, or only 50 leds. Possible solutions:
 
-**First – Be sure your GROUND is connected to the MCU, led stripss, and the power supply solidly!**
+**First – Be sure your GROUND is connected to the MCU, led strips, and the power supply solidly!**
 
 - The best solution is to use my LED Extender shields to break down the array into multiple sets. 
 - Use heavier data/clock wires (many Dupont jumpers wires are only 26 awg.)
