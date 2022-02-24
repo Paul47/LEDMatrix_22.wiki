@@ -1,6 +1,4 @@
-A. Dr Oldies LED Extender
-
-## Dr Oldies LED Extender
+## LED Extender Shields
 
 <img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_7.png" width = "300" align = "RIGHT">
 
