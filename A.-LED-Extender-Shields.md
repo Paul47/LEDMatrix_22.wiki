@@ -17,11 +17,11 @@ Setup(){
 <Figure 10 LED Extender Teensy Shield. The teensy can be mounted in two directions for two pin configurations.>
 
 ##### Configurations: for ordering:
-- LED Extender for 1-wire led stripss
+- LED Extender for 1-wire led strips
   - Shield_1W - Shield for Teensy 3.5 – 4.1 (4.0 or 4.1 recommended)
   - NON-shield_1W - Non-shield version recommend for 32 bit MCUs
 
-- LED Extender for 2-wire wire led stripss
+- LED Extender for 2-wire wire led strips
   - Shield_2W - Shield for Teensy 3.5 – 4.1 (4.0 or 4.1 recommended)
   - NON-shield_2W - Non-shield version recommend for 32 bit MCUs
 
@@ -76,7 +76,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 | 	                          |Configuration_22.h settings                                                                         |
 | ---                         | ---                                                                                                |
 |                             |Simple led array without tiles and zigzaging.                                                       |
-|                             |led array can be cut into multiple led stripss (maximum 16). Using the LED Extender to connect strips|
+|                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips|
 |                             |                                                                                                    |
 |**Initialize array with:**   |                                                                                                    |
 |                             |*cLEDMatrix<MATRIX_WIDTH_DIR, MATRIX_HEIGHT_DIR, MATRIX_TYPE> leds;*                                |
@@ -90,7 +90,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 | 		                      |Configuration_22.h setting                                                                           |
 | ---                         | ---                                                                                                 |
 |                             |Complex arrays with Blocks/tiling sub-configurations.                                                |
-|                             |led array can be cut into multiple led stripss (maximum 16). Using the LED Extender to connect strips.|
+|                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
 |                             |                                                                                                     |
 |**Initialize array with:**   |                                                                                                     |
 |                             |cLEDMatrix<MATRIX_TILE_WIDTH, MATRIX_TILE_HEIGHT, LEDS_IN_TILE,  MATRIX_TILE_H_DIR, MATRIX_TILE_V_DIR, TILES_IN_MATRIX> leds;|
