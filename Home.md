@@ -27,10 +27,10 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - A report generator to confirm proper led array mapping configuration.
 - Method names now use Adafruit_GFX naming (for similar methods).
  
-*Dr Oldies LED Extender shields*,
-- Along with a soon-to-be-release *Dr Oldies LED Extender shields*, 1-wire and 2-wire led stripss can be wired in multiple Banks to reduce led strips length. The extender: 
+*My LED Extender shields*,
+- Along with my *LED Extender shields* (https://github.com/Paul47/FastLED_Extender_boards), 1-wire and 2-wire led stripss can be wired in multiple Banks to reduce led strips length. The extenders: 
   - Eliminates led "sparkle" and flashing (a frustrating problem with 2-wire led types) by reducing the number of leds needed in series.
-  - With proper power supplies, and wiring, the Extender can support up to at least 256 leds per strip. That's 64,000 leds! A 32 bit MCU such as the Teensy 4.0/4.1 is required.
+  - With proper power supplies, and wiring, the Extenders (https://github.com/Paul47/FastLED_Extender_boards) can support up to at least 256 leds per strip. That's 64,000 leds! A 32 bit MCU such as the Teensy 4.0/4.1 is required.
   - Multiplexes controller wiring, reducing pin count 1-wire or 2-wire led stripss. Up to 16 led stripss/panels with only 8 wires! (4 for 2 DATA + 2 CLOCK pins, and up to 4 more "enable" pins to switch between Banks of led stripss.
   - Voltage step up from 3.3v to 5v.
   - Isolates the MCU from the led wiring. 
