@@ -54,7 +54,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 |                          | MATRIX_TILE_HEIGHT, MATRIX_TILE_WIDTH and related variables are not defined|
 |                          | 		                                                                   |
 |**Initialize array with:**|                                                                           |
-| 	                       |*cLEDMatrix<MATRIX_WIDTH_DIR, MATRIX_HEIGHT_DIR, MATRIX_TYPE> leds;*       |
+| 	                       |*cLEDMatrix leds;*       |
 
 ```c
 #define HAS_BLOCKS  true 
@@ -66,7 +66,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 |                            |Array is made up of one continuous led strips.                      |
 | 		                     |                                                                   |
 |**Initialize array with:**	 |                                                                   |
-|                            |*cLEDMatrix<MATRIX_TILE_WIDTH, MATRIX_TILE_HEIGHT, LEDS_IN_TILE,   MATRIX_TILE_H_DIR, MATRIX_TILE_V_DIR, TILES_IN_MATRIX> leds;*                                    |
+|                            |*cLEDMatrix leds;*                                    |
 
 ```c
 #define HAS_BLOCKS  false  
@@ -79,7 +79,7 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 |                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips|
 |                             |                                                                                                    |
 |**Initialize array with:**   |                                                                                                    |
-|                             |*cLEDMatrix<MATRIX_WIDTH_DIR, MATRIX_HEIGHT_DIR, MATRIX_TYPE> leds;*                                |
+|                             |*cLEDMatrix leds;*                                |
 |**Add addleds() to setup():**|                                                                                                    |
 |  |*leds. addleds();*                                        |
 
@@ -93,5 +93,5 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 |                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
 |                             |                                                                                                     |
 |**Initialize array with:**   |                                                                                                     |
-|                             |cLEDMatrix<MATRIX_TILE_WIDTH, MATRIX_TILE_HEIGHT, LEDS_IN_TILE,  MATRIX_TILE_H_DIR, MATRIX_TILE_V_DIR, TILES_IN_MATRIX> leds;|
+|                             |*cLEDMatrix leds;*|
 
