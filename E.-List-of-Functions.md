@@ -4,9 +4,9 @@ E. List of Functions
 
 **All Arrays are Public**
 
-In LEDMatrix_22 the led array struct CRGB  leds[] should be used for addressing color memory. However, both the FastLED array m_LEDS[] and the LED Extender strip array are pubic for advanced programming.
+In LEDMatrix_22 the led array struct CRGB  leds[] should be used for addressing color memory. However, both the FastLED array cLED[] and the LED Extender strip array are pubic for advanced programming.
  ```c
- struct CRGB *m_LEDS;         //LEDMatrix_22 moved to public from protected
+ struct CRGB *cLED;         //LEDMatrix_22 moved to public from protected
  struct CRGB* e_LEDS;           //Extender output array. Sized to longest led strips
 
  cLEDMatrixBase();
