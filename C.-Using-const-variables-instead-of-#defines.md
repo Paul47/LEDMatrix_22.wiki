@@ -29,17 +29,14 @@ List of all definitions describing the matrix panel
 "c." is the user defined class such as "leds."
 
 |     Variable        | #defines      |      Settings 
-| --- | --- | --- |
+| ---                 | ---           | --- |
 | **Matrix Panel**    | 
 | c.matrixWidth       | MATRIX_WIDTH  | former LEDMatrix use negative value for rev 
 | c.matriHeight       | MATRIX_HEIGHT | former LEDMatrix use negative value for rev 
 | c.matrixType        | MATRIX_TYPE   | HORIZONTAL_MATRIX, VERTICAL_MATRIX, 
 |                     |               | HORIZONTAL_ZIGZAG_MATRIX, VERTICAL_ZIGZAG_M 
-|                     |               | **what direction does the FIRST row of leds flow? 
-| c.ledsHrorizDir      | LEDS_HORIZ_DIR     | LEFT_2_RIGHT, RIGHT_2_LEFT 
-| c.ledsVertDir        | LEDS_VERT_DIR      | BOTTOM.UP, TOP_DOWN 
 |                     |               
-| **Tiles**     |               
+| **Tiles**           |               
 | c.tileWidth         | MATRIX_TILE_WIDTH   | width of EACH MATRIX tile (not total across the entire panel 
 | c.tileHeight        | MATRIX_TILE_HEIGHT  | height of each matrix tile 
 | c.tilesPerRow       | MATRIX_TILE_H       | number of matrices arranged horizontally 
@@ -48,8 +45,6 @@ List of all definitions describing the matrix panel
 |                     |                     | HORIZONTAL_ZIGZAG_MATRIX, VERTICAL_ZIGZAG_MATRIX 
 | c.tileFlow          | TILES_IN_MATRIX     | HORIZONTAL_TILES, VERTICAL_TILES, 
 |                     |                     | HORIZONTAL_ZIGZAG_TILES, VERTICAL_ZIGZAG_TILES 
-| c.tileledsHorizDir   | LEDS_HORIZ_DIR      | LEFT_2_RIGHT, RIGHT_2_LEFT
-| c.tileledsVertDir    | LEDS_VERT_DIR       | BOTTOM_UP, TOP_DOWN 
 |                     |                     |  
 | **Extender**        |                     |  
 | c.numBanks          | NUM_BANKS           | 1 to 4 extender "banks" 
