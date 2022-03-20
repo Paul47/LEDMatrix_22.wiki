@@ -28,13 +28,13 @@ List of all definitions describing the matrix panel
 
 "c." is the user defined class such as "leds."
 
-|     Variable        | #defines      |      Settings 
-| ---                 | ---           | --- |
+|     Variable        | #defines            |      Settings 
+| ---                 | ---                 | --- |
 | **Matrix Panel**    | 
-| c.matrixWidth       | MATRIX_WIDTH  | former LEDMatrix use negative value for rev 
-| c.matriHeight       | MATRIX_HEIGHT | former LEDMatrix use negative value for rev 
-| c.matrixType        | MATRIX_TYPE   | HORIZONTAL_MATRIX, VERTICAL_MATRIX, 
-|                     |               | HORIZONTAL_ZIGZAG_MATRIX, VERTICAL_ZIGZAG_M 
+| c.matrixWidth       | MATRIX_WIDTH        | former LEDMatrix use negative value for rev 
+| c.matriHeight       | MATRIX_HEIGHT       | former LEDMatrix use negative value for rev 
+| c.matrixType        | MATRIX_TYPE         | HORIZONTAL_MATRIX, VERTICAL_MATRIX, 
+|                     |                     | HORIZONTAL_ZIGZAG_MATRIX, VERTICAL_ZIGZAG_M 
 |                     |               
 | **Tiles**           |               
 | c.tileWidth         | MATRIX_TILE_WIDTH   | width of EACH MATRIX tile (not total across the entire panel 
