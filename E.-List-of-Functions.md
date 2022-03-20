@@ -101,11 +101,11 @@ void freeBlock(uint8_t blockNum);
 ```
 ==============LEDMatrix_22  EXTENDER hardware ======================
 ```c
-void LEDShow();
-void LEDShow(uint8_t gBrightness);
-void LEDShow(uint8_t Bank, uint8_t gBrightness);
-void LEDShow(uint8_t Bank1, uint8_t Bank2, uint8_t gBrightness);
-void LEDShow(uint8_t Bank1, uint8_t Bank2, uint8_t Bank3, uint8_t gBrightness);
+void show();
+void show(uint8_t gBrightness);
+void show(uint8_t Bank, uint8_t gBrightness);
+void show(uint8_t Bank1, uint8_t Bank2, uint8_t gBrightness);
+void show(uint8_t Bank1, uint8_t Bank2, uint8_t Bank3, uint8_t gBrightness);
 void addleds();
 void defineBanks();
 ```
