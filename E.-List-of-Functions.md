@@ -5,6 +5,9 @@ E. List of Functions
 **All Arrays are Public**
 
 In LEDMatrix_22 the led array struct CRGB  leds[] should be used for addressing color memory. However, both the FastLED array cLED[] and the LED Extender strip array are pubic for advanced programming.
+
+**NOTE: The LEDMatrix_22 “show” (exmple: leds.show();) function to display the led buffer MUST BE USED in place of FatLED.show() or NO LEDs may light up! The new show function controls tile and extender features.**
+
  ```c
  struct CRGB *cLED;         //LEDMatrix_22 moved to public from protected
  struct CRGB* e_LEDS;           //Extender output array. Sized to longest led strips
