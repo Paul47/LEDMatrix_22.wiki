@@ -41,10 +41,10 @@ Here is a list of the pin combinations. See the LED Extender Shield documentatio
 
 #### Understanding the configuration header sections in combination
 
-When you add or remove the tiles/Blocks and the Extender functionality, the initialization calls for LEDMatrix/FastLED changes. To avoid compile errors, use the following comments.
+When you add or remove the tiles and the Extender functionality, the initialization calls for LEDMatrix/FastLED changes. To avoid compile errors, use the following comments.
 
 ```c
-#define HAS_BLOCKS  false  
+#define HAS_TILES  false  
 #define HAS_EXTENDER  false
 ```
 | 	                       | 	Configuration_22.h settings	                                           |
@@ -57,19 +57,19 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 | 	                       |*cLEDMatrix leds;*       |
 
 ```c
-#define HAS_BLOCKS  true 
+#define HAS_TILES  true 
 #define HAS_EXTENDER false
 ```
 |                            |Configuration_22.h settings                                        |
 | ---                        | ---                                                               |
-|                            |Complex arrays with Blocks/tiling sub-configurations.              |
+|                            |Complex arrays with tiling sub-configurations.              |
 |                            |Array is made up of one continuous led strips.                      |
 | 		                     |                                                                   |
 |**Initialize array with:**	 |                                                                   |
 |                            |*cLEDMatrix leds;*                                    |
 
 ```c
-#define HAS_BLOCKS  false  
+#define HAS_TILES  false  
 #define HAS_EXTENDER  true
 ```
 
@@ -84,12 +84,12 @@ When you add or remove the tiles/Blocks and the Extender functionality, the init
 |  |*leds. addleds();*                                        |
 
 ```c
-#define HAS_BLOCKS  true
+#define HAS_TILES  true
 #define HAS_EXTENDER  true
 ```
 | 		                      |Configuration_22.h setting                                                                           |
 | ---                         | ---                                                                                                 |
-|                             |Complex arrays with Blocks/tiling sub-configurations.                                                |
+|                             |Complex arrays with tiling sub-configurations.                                                |
 |                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
 |                             |                                                                                                     |
 |**Initialize array with:**   |                                                                                                     |
