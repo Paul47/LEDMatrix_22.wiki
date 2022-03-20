@@ -47,7 +47,7 @@ When you add or remove the tiles and the Extender functionality, the initializat
 #define HAS_TILES  false  
 #define HAS_EXTENDER  false
 ```
-| 	                       | 	Configuration_22.h settings	                                           |
+| 	                   | 	Configuration_22.h settings	                                           |
 | ---                      | ---                                                                       |
 |                          |Simple led array with one continuous led strips.                            |
 |                          |No tiling or Extender Bank routines available.	                           |
@@ -64,8 +64,8 @@ When you add or remove the tiles and the Extender functionality, the initializat
 | ---                        | ---                                                               |
 |                            |Complex arrays with tiling sub-configurations.              |
 |                            |Array is made up of one continuous led strips.                      |
-| 		                     |                                                                   |
-|**Initialize array with:**	 |                                                                   |
+| 		             |                                                                   |
+|**Initialize array with:**  |                                                                   |
 |                            |*cLEDMatrix leds;*                                    |
 
 ```c
@@ -73,7 +73,7 @@ When you add or remove the tiles and the Extender functionality, the initializat
 #define HAS_EXTENDER  true
 ```
 
-| 	                          |Configuration_22.h settings                                                                         |
+| 	                      |Configuration_22.h settings                                                                         |
 | ---                         | ---                                                                                                |
 |                             |Simple led array without tiles and zigzaging.                                                       |
 |                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips|
@@ -87,7 +87,7 @@ When you add or remove the tiles and the Extender functionality, the initializat
 #define HAS_TILES  true
 #define HAS_EXTENDER  true
 ```
-| 		                      |Configuration_22.h setting                                                                           |
+| 		              |Configuration_22.h setting                                                                           |
 | ---                         | ---                                                                                                 |
 |                             |Complex arrays with tiling sub-configurations.                                                |
 |                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
