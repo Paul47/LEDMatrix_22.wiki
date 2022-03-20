@@ -18,7 +18,7 @@ The LEDMatrix_22 library is a **medium weight**, two-dimensional graphics librar
 - 2-wire leds: APA102, Adafruit's DotStar, SK9822, HD1701, LPD8806, SM16716, WS2801.
 - 1-wire Neomatrix led stripss and arrays (WS2812, etc.). 
 - 24 bit color image and basic sprite display (no edge detection).
-- Block save/restore to restore backgrounds.
+- Tile save/restore to restore backgrounds.
 - Transparent sprite drawing. (No boundary detection)
 - Text, image, and sprite rotation in 90 deg increments.
 - Option to read a XYTable_LookUp.h to replace slower, complex coordinate calculations. 
