@@ -61,7 +61,7 @@ When LEDMatrix_22 creates your cLEDMatrix leds; array for NUM_LEDS, it actually 
 	3. The boolean flag inBounds = false for out of bounds array addresses 
 	
 ### Example:
-
+```c
 cLEDMatrix leds;             //creates an array of NUM_LEDS (actually NUM_LEDS + 1)
 CRGB* pleds = leds.cLED;   //pointer to your leds[] array to access directly
 .
@@ -69,9 +69,9 @@ CRGB* pleds = leds.cLED;   //pointer to your leds[] array to access directly
 .
 pleds[leds.mXY(sin8(x + _scale / 2), sin8(y + _scale / 2)] = color;
 If ( ! inBounds) Serial.Print "x,y out of bounds error");
-
+```
 Alternately:
-
+```c
 Index = leds.mXY(sin8(x + _scale / 2), sin8(y + _scale / 2);
 If (leds.inBounds){
 	pleds[index] = color;
@@ -79,3 +79,4 @@ If (leds.inBounds){
 else{
 	Serial.print ("debug: xy out of bounds error");
 }
+```
