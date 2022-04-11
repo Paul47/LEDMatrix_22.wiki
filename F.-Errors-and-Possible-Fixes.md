@@ -36,3 +36,46 @@ This .cpp may cause compile errors in Visual Studio or VS Code when a new sln or
 ##### No leds light up!?!
 
 First check that you are using the LEDMatrix_22 .show() function (example: leds.show();) in place of FastLED.show();. The new show() function handles tiling and the Extender Shield.
+
+## Crashes - Handling Out of Bounds Index and Coordinates
+
+### MCU crashes, (the THUNK from your speakers), or repeated reboots of your MCU is most likely caused by:
+
+Setting out of bounds x or y coordinates
+Calculating invalid indexes with mXY(x, y) 
+
+### Good Practices to address the led array
+
+LEDMatrix_22 handles all mapping of your led array such as tiles, zigzaging, and rotations.
+
+	1. Never circumvent the library functions by adding color data driectly from the leds[] array.
+	2. Use LEDMAtrix_22's draw functions like drawPixel(), dreawLine() and so on.
+	3. To address the led array directy, use mXY().
+	
+### How LEDMatrix_22 Handles  Out of Bounds Errors
+
+When LEDMatrix_22 creates your cLEDMatrix leds; array for NUM_LEDS, it actually creates the array of size CRGB NUM_LEDS + 1. 
+
+	1. Any out of bounds index is directed to leds[NUM_LEDS + 1] to avoid C code memory crashes.
+	2. The boolean flag inBound = true for valid  in-bounds addresses.
+	3. The boolean flag inBounds = false for out of bounds array addresses 
+	
+### Example:
+
+cLEDMatrix leds;             //creates an array of NUM_LEDS (actually NUM_LEDS + 1)
+CRGB* pleds = leds.cLED;   //pointer to your leds[] array to access directly
+.
+.
+.
+pleds[leds.mXY(sin8(x + _scale / 2), sin8(y + _scale / 2)] = color;
+If ( ! inBounds) Serial.Print "x,y out of bounds error");
+
+Alternately:
+
+Index = leds.mXY(sin8(x + _scale / 2), sin8(y + _scale / 2);
+If (leds.inBounds){
+	pleds[index] = color;
+}
+else{
+	Serial.print ("debug: xy out of bounds error");
+}
