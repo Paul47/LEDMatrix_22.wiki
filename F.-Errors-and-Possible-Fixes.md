@@ -48,16 +48,16 @@ Calculating invalid indexes with mXY(x, y)
 
 LEDMatrix_22 handles all mapping of your led array such as tiles, zigzaging, and rotations.
 
-	1. Never circumvent the library functions by adding color data driectly from the leds[] array.
-	2. Use LEDMAtrix_22's draw functions like drawPixel(), dreawLine() and so on.
-	3. To address the led array directy, use mXY().
+	1. Never circumvent the library functions by adding color data directly from the leds[] array.
+	2. Use LEDMAtrix_22's draw functions like drawPixel(), drawLine() and so on.
+	3. To address the led array directly, use mXY().
 	
 ### How LEDMatrix_22 Handles  Out of Bounds Errors
 
 When LEDMatrix_22 creates your cLEDMatrix leds; array for NUM_LEDS, it actually creates the array of size CRGB NUM_LEDS + 1. 
 
 	1. Any out of bounds index is directed to leds[NUM_LEDS + 1] to avoid C code memory crashes.
-	2. The boolean flag inBound = true for valid  in-bounds addresses.
+	2. The boolean flag inBounds = true for valid  in-bounds addresses.
 	3. The boolean flag inBounds = false for out of bounds array addresses 
 	
 ### Example:
