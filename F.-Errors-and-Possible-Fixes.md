@@ -54,7 +54,7 @@ LEDMatrix_22 handles all mapping of your led array such as tiles, zigzaging, and
 	
 ### How LEDMatrix_22 Handles  Out of Bounds Errors
 
-When LEDMatrix_22 creates your cLEDMatrix leds; array for NUM_LEDS, it actually creates the array of size CRGB NUM_LEDS + 1. 
+When LEDMatrix_22 creates your cLEDMatrix leds; array for NUM_LEDS, it actually creates the array of size CRGB NUM_LEDS+1. 
 
 	1. Any out of bounds index is directed to leds[NUM_LEDS + 1] to avoid C code memory crashes.
 	2. The boolean flag inBounds = true for valid  in-bounds addresses.
