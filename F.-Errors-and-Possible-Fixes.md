@@ -2,6 +2,12 @@ F. Errors and Possible Fixes
 
 ### Errors and Possible Fixes
 
+##### NO DISPLAY when calling FastLED.show()
+ALL calls to *FastLED.show()* MUST BE CHANGED TO to the LEDMATRIX_22 function. For example: *leds.show()* since LEDMATRIX_22 handles all matrix permutations.
+
+##### NO BRIGHTNESS CHANGE when calling FastLED.setBrightness(brightness)
+ALL calls to *FastLED.setBrightness()* MUST BE CHANGED TO to the LEDMATRIX_22 function. For example: *leds.setBrightness()* since LEDMATRIX_22 uses FastLED controllers. The controllers require a current brightness value when accessed.
+
 ##### Sparkles and pattern breakup (Dotstar and APA102)
 Data transmission for 2-wire leds fail if strips are “too long.” Depending on your setup, this may be after 255, 144, or only 50 leds. Possible solutions:
 
