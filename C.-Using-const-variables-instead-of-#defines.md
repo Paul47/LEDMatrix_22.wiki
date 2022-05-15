@@ -3,11 +3,11 @@ C. Using const variables instead of #defines
 ### Using constant variables instead of #defines
 
 ##### #define compiler errors
-Previous LEDMatrix versions and FastLED used (required) #defined constants like #define NUM_LEDS to configure the led matrix panel. In LEDMatrix_22 the configuration definitions for HAS_TILES and HAS_EXTENDER are optional. In fact, they may not even be defined if these sections of the configuration_22.h file are deleted. This can cause compiler errors. For example when MATRIX_TILE_HEIGHT is not defined because HAS_TILES is false.
+Previous LEDMatrix versions and FastLED used (required) #defined constants like #define NUM_LEDS to configure the led matrix panel. In LEDMatrix_22 the configuration definitions for HAS_TILES and HAS_BANKS are optional. In fact, they may not even be defined if these sections of the configuration_22.h file are deleted. This can cause compiler errors. For example when MATRIX_TILE_HEIGHT is not defined because HAS_TILES is false.
 
 ##### Side stepping this issue
 
-Using constant variables (see the table below) instead of #defines eliminates complier errors if defines are not instantiated (for example when MATRIX_TILE_HEIGHT is not defined because HAS_TILES is false).  LEDMatrix_22 declares a set of constant variable with similar names. These default to zero if their corresponding HAS_TILES and/or HAS_EXTENDER are not defined or set to false.
+Using constant variables (see the table below) instead of #defines eliminates complier errors if defines are not instantiated (for example when MATRIX_TILE_HEIGHT is not defined because HAS_TILES is false).  LEDMatrix_22 declares a set of constant variable with similar names. These default to zero if their corresponding HAS_TILES and/or HAS_BANKS are not defined or set to false.
 
 For example: If HAS_TILES is not defined or HAS_TILES = false, MATRIX_TILE_HEIGHT is not defined and will cause a compiler error in present ANYWHERE in your sketch. In this case use leds.tileHeight in your code instead of MATRIX_TILE_HEIGHT. ”c.” is the class name you used to configure the library. In the examples this is leds. So the variable is leds.tileHeight. The variable leds.tileHeight = 0 by default if tiless are not Enabled. No complier errors will occur and loops over leds.tileHeight rather than MATRIX_TILE_HEIGHT are skipped. 
 
@@ -46,8 +46,8 @@ List of all definitions describing the matrix panel
 | c.tileFlow          | TILES_IN_MATRIX     | HORIZONTAL_TILES, VERTICAL_TILES, 
 |                     |                     | HORIZONTAL_ZIGZAG_TILES, VERTICAL_ZIGZAG_TILES 
 |                     |                     |  
-| **Extender**        |                     |  
-| c.numBanks          | NUM_BANKS           | 1 to 4 extender "banks" 
+| **Banks**        |                     |  
+| c.numBanks          | NUM_BANKS           | 0/1 Banks. 1 to 4 Banks using LED Extender 
 | c.stripsPerBank     | STRIPS_PER_BANK     | 1 or more but 4 strips per Bank is the most 
 | c.ledsPerBank       | LEDS_PER_BANK       | equally split the total number of leds across 
 | c.ledsPerStrip      | LEDS_PER_STRIP      | number of leds in each continuous string 
