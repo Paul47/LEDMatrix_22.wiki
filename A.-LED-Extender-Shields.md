@@ -29,28 +29,28 @@ Setup(){
 Instead of one large led array, to use strips and Banks we must use these Controllers - one per led strips BUT for my Banks, the "output" array is only part of the full led array. For a 1024 led array with 4 Banks, each is only 256 leds in 4 strips. Further, for 4 strips in each bank we now have 64 leds in each strip and 4 controllers as below.
 Finally, each BANK is using the same 4 pins and the SAME 256 led array. memcpy copies the 256 led portion of the fill array into this 256 led output array, once for each Bank.	
 
-#### Section 3a: #define HAS_EXTENDER
+#### Section 3a: #define HAS_BANKS
 
 If you are not using the multiple led strips or LED Extender Shields, ignore this section and the header definitions. Set HAS_EXTENDER false, or use an example configuration_22.h without this section.
 
 
-#### Section 3b: LED Extender pin definitions in the Extender section
+#### Section 3b: LED Extender pin definitions in the Banks section
 
 The led Shield can be connected to the Teensy (any 3.2 to 4.1) in two directions. If Teensy pins are needed for other operations or controls the Extender interferes with, hopefully, rotating the shield will free up the needed pins. 
 Here is a list of the pin combinations. See the LED Extender Shield documentation for more details.
 
 #### Understanding the configuration header sections in combination
 
-When you add or remove the tiles and the Extender functionality, the initialization calls for LEDMatrix/FastLED changes. To avoid compile errors, use the following comments.
+When you add or remove the Tiles, Banks, and the Extender functionality, the initialization calls for LEDMatrix/FastLED changes. To avoid compile errors, use the following comments.
 
 ```c
 #define HAS_TILES  false  
-#define HAS_EXTENDER  false
+#define HAS_BANKS  false
 ```
 | 	                   | 	Configuration_22.h settings	                                           |
 | ---                      | ---                                                                       |
 |                          |Simple led array with one continuous led strips.                            |
-|                          |No tiling or Extender Bank routines available.	                           |
+|                          |No tiling or Banking routines available.	                           |
 |                          | MATRIX_TILE_HEIGHT, MATRIX_TILE_WIDTH and related variables are not defined|
 |                          | 		                                                                   |
 |**Initialize array with:**|                                                                           |
@@ -58,7 +58,7 @@ When you add or remove the tiles and the Extender functionality, the initializat
 
 ```c
 #define HAS_TILES  true 
-#define HAS_EXTENDER false
+#define HAS_BANKS false
 ```
 |                            |Configuration_22.h settings                                        |
 | ---                        | ---                                                               |
@@ -70,13 +70,13 @@ When you add or remove the tiles and the Extender functionality, the initializat
 
 ```c
 #define HAS_TILES  false  
-#define HAS_EXTENDER  true
+#define HAS_BANKS  true
 ```
 
 | 	                      |Configuration_22.h settings                                                                         |
 | ---                         | ---                                                                                                |
 |                             |Simple led array without tiles and zigzaging.                                                       |
-|                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips|
+|                             |led array can be cut into multiple led strips. Up to 4, and a maximum 16 Using the LED Extender to connect strips|
 |                             |                                                                                                    |
 |**Initialize array with:**   |                                                                                                    |
 |                             |*cLEDMatrix leds;*                                |
@@ -85,12 +85,12 @@ When you add or remove the tiles and the Extender functionality, the initializat
 
 ```c
 #define HAS_TILES  true
-#define HAS_EXTENDER  true
+#define HAS_BANKS  true
 ```
 | 		              |Configuration_22.h setting                                                                           |
 | ---                         | ---                                                                                                 |
 |                             |Complex arrays with tiling sub-configurations.                                                |
-|                             |led array can be cut into multiple led strips (maximum 16). Using the LED Extender to connect strips.|
+|                             |led array can be cut into multiple led strips. Up to 4, and a maximum 16 Using the LED Extender to connect strips|
 |                             |                                                                                                     |
 |**Initialize array with:**   |                                                                                                     |
 |                             |*cLEDMatrix leds;*|
