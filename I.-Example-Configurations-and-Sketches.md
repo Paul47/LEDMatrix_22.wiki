@@ -10,9 +10,9 @@ In the examples folder there are 3 types of examples:
 * example_configuration files
 > * 1x144 led strips
 > * 8x8_LEDS_zigzag_Panel
-> * 16x16_2x2 tiles_zigzag_NO_extender
-> * 32x32_4x4_tiles_zigzag_4x4_extender
-> * 32x32_4x4_tiles_zigzag_NO_extender
+> * 16x16_2x2 tiles_zigzag_NO_Banks
+> * 32x32_4x4_tiles_zigzag_4x4_Banks
+> * 32x32_4x4_tiles_zigzag_NO_Banks
 * examples (Sketches)
 > * bitmaps_and_sprite_tests
 > * bitmap_test
@@ -21,7 +21,7 @@ In the examples folder there are 3 types of examples:
 > * sprites_test
 > * Cylon_22
 > * Cylon_strip
-* Extender test examples
+* Banks & Extender test examples
 > * flowingRainbow_22
 > * fontTest
 > * introduction
@@ -67,25 +67,25 @@ Menu driven mapping tests for LEDMatrix_22 library
 
 This sketch allows you to test the mapping of your matrix panel. These menu functions are available through the serial terminal. The general report is printed first so you can review your settings.
 
-If your setting do not include tiling or the extender hardware, these choices will be disabled.
+If your setting do not include Tiling, Banks, or the Extender hardware, these choices will be disabled.
 
-MOST PROBLEMS ARE CAUSED BY IMPROPER SETTINGS OF THE MATRIX PANEL, TILES. OR EXTENDER SETTINGS
+MOST PROBLEMS ARE CAUSED BY IMPROPER SETTINGS OF THE MATRIX PANEL, TILES. OR BANKS SETTINGS
 
 Note: TT_numbers_Progmem.h is a small “Tom Thumb” character set file with only numbers to display 
 
 #### MENU tiling and bank sequences.
     *Sketch functionality*
-    Locate and exercise your matrix panel, Extender Banks and Strips.
+    Locate and exercise your matrix panel, Banks and Strips.
     This is an interactive menu on serial monitor to select functions:
         If no tiles, menu stops after 'd' 
-        If no Extender, menu stops after 'e' 
+        If no Banks or Extenders are enabled, menu stops after 'e' 
     
     a. We will report your configuration.
     b. Draw triangles in starting corner and each corner of matrix
     IF HAS_TILES
     c.    Draw arrows in starting corners and centers of tiles
     d.    Light up each tile AND print the number of the tile in sequence
-    IF HAS_EXTENDER
+    IF HAS_BANKS
     e.    Light up each Bank and number in sequence
     f.    Light up each strips
     g. Display this MENU
