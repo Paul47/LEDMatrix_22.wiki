@@ -13,7 +13,8 @@ Data transmission for 2-wire leds fail if strips are “too long.” Depending o
 
 **First – Be sure your GROUND is connected to the MCU, led strips, and the power supply solidly!**
 
-- The best solution is to use my LED Extender shields to break down the array into multiple sets. 
+- Try splitting you your data line and strip into 1 to 4 segments and using Banking.
+- For long strings or large arrays, the best solution is to use my LED Extender shields to break down the array into multiple sets. 
 - Use heavier data/clock wires (many Dupont jumpers wires are only 26 awg.)
 - Use heavier power lines and “inject” addition power along the strips. 
 Dimming at far end of strip
