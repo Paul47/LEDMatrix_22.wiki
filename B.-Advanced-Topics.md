@@ -20,9 +20,9 @@ For multiplexing/banking, a new array, e_leds[] is created in the .addleds(funct
 **NOTE: The addleds() call REPLACES the FastLED.addleds call. 
 All initialization is performed by addleds()**
 ```c
-leds. addleds();      // init params for Extender functions
+leds. addleds();      // init params for all functions
 ```
-Here is how the Extender Banking is segmented from the full led matrix array:
+Here is how the Banking is segmented from the full led matrix array:
 
 <img src="https://github.com/Paul47/LEDMatrix_22/blob/main/wiki_images/image_6.png" width = "700">
 
