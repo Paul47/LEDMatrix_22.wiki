@@ -4,13 +4,21 @@ E. List of Functions
 
 **All Arrays are Public**
 
-In LEDMatrix_22 the led array struct CRGB  leds[] should be used for addressing color memory. However, both the FastLED array cLED[] and the LED Extender strip array are pubic for advanced programming.
+In LEDMatrix_22 the led array struct CRGB pleds[] should be used for addressing color memory. However, both the FastLED array cLED[] and the LEDMatrix strip array are pubic for advanced programming.
 
-**NOTE: The LEDMatrix_22 “show” (exmple: leds.show();) function to display the led buffer MUST BE USED in place of FatLED.show() or NO LEDs may light up! The new show function controls tile and extender features.**
+To set up pleds[] for access, add the following to your sketch:
+
+```c
+//pleds[] and leds.cLED[] are equivalent. Use whichever you prefer
+cLEDMatrix leds;
+CRGB* pleds = leds.cLED;   //pointer to your leds[] array to access directly
+```
+
+**NOTE: The LEDMatrix_22 “show” (example: leds.show();) function to display the led buffer MUST BE USED in place of FatLED.show() or NO LEDs may light up! The new show function controls Tile, Banks and Extender features.**
 
  ```c
  struct CRGB *cLED;         //LEDMatrix_22 moved to public from protected
- struct CRGB* e_LEDS;           //Extender output array. Sized to longest led strips
+ struct CRGB* e_LEDS;           //Bank output array. Sized to longest led strips
 
  cLEDMatrixBase();
 virtual uint32_t mXY(uint16_t x, uint16_t y)=0;
@@ -102,7 +110,7 @@ void blockRestore(uint8_t blockNum, int16_t x1, int16_t y1);
 void blockRestore(uint8_t blockNum);
 void freeBlock(uint8_t blockNum);
 ```
-==============LEDMatrix_22  EXTENDER hardware ======================
+==============LEDMatrix_22  BANKS & EXTENDER hardware ======================
 ```c
 void show();
 void show(uint8_t gBrightness);
